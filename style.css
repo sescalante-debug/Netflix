@@ -92,14 +92,14 @@ input {
 }
 
 input:focus {
-    border-color: #e50914; /* Rojo Netflix */
+    border-color: #b20710; /* Rojo Netflix */
     background-color: #000;
 }
 
 .btn-primary {
     width: 100%;
     padding: 16px;
-    background-color: #e50914; /* Rojo Netflix */
+    background-color: #b20710; /* Rojo Netflix */
     color: #fff;
     border: none;
     border-radius: 4px;
@@ -148,4 +148,16 @@ input:focus {
 #successMessage i {
     margin-right: 10px;
     color: #46d369; /* Verde éxito */
+}
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #ccc;
+}
+.footer a {
+    color: #e5e5e5;
+    text-decoration: none;
+    margin: 0 5px;
 }
